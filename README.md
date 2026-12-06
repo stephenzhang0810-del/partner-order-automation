@@ -2,7 +2,7 @@
 
 An Excel and VBA workflow I built to fix a slow, manual sample ordering process for a CPG company's sports partnerships team.
 
-> **This is a rebuild with fake data.** The original lives inside the company. Every product, partner, cost and email address here is made up so the project can be public. The structure, rules and logic match what I built.
+> **This is a rebuild with fake data.** The original lives inside the company. Every product, partner, cost and email address here is made up so the project can be public. The structure, rules and logic follow what I built, with two differences listed under [What's different from the original](#whats-different-from-the-original).
 
 ---
 
@@ -26,8 +26,8 @@ So the fix had to stop bad orders from being placed at all, not just make retypi
 | **Partner order form** | Partners pick from a dropdown that only shows products we can actually ship, then enter cases. |
 | **Automatic checks** | Every line and header field is checked as it's typed: lead time, delivery day, ship-to details, duplicates, large orders. |
 | **Plant order form** | Rebuilds the order in the plant's format by itself. Only lines that pass every check come through. Nobody retypes anything. |
-| **Email macro** | One click drafts the order email to the plant with the table, totals, ship-to and PO reference filled in. It opens for review and never sends on its own. |
-| **Budget tracker** | Tracks sample spend (cost of goods) against the sampling budget, including the order that's about to go out. |
+| **Email macro** | One click drafts the order email to the plant with the table, totals, ship-to and PO reference filled in. It opens for review and never sends on its own. Internal only, never in the partner's copy. |
+| **Budget tracker** | Tracks sample spend (cost of goods) against the sampling budget, including the order that's about to go out. Demo version, see below. |
 | **Guides** | A partner guide and a handover guide, so the process doesn't depend on me. |
 
 ## How it flows
@@ -59,6 +59,11 @@ Partner fills order form ──► Checks run automatically ──► Plant form
 | Lead time | Longest lead time on the order sets the earliest delivery date | Rush requests the plant couldn't meet |
 
 The demo workbook opens on a messy sample order on purpose, so you can see the checks catch a duplicate line, a product that isn't on the list, a large line and a missing address.
+
+## What's different from the original
+
+- **The email step.** At work I deliberately kept the email macro out of the file partners fill in, so they never see internal contacts or the plant's details. This demo puts everything in one workbook so it's a single download.
+- **The budget tracker.** I was still building the cost of goods tracker when my term ended. The version here shows where it was headed. Budget, costs and spend are all invented.
 
 ## Testing
 
